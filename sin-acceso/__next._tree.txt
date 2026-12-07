@@ -1,0 +1,4 @@
+:HL["/olimpex-crm-app/_next/static/chunks/2ktgbo0qzf8eu.css","style"]
+2:[["children",{"s":"__PAGE__","h":160}]]
+1:[["children",{"s":"sin-acceso","h":96,"c":"$Q2"}]]
+0:{"b":"J_J2tK2lOm8yFsS5TjIa6","t":{"t":{"s":"","h":80,"c":"$Q1"}}}

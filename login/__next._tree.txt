@@ -1,0 +1,5 @@
+:HL["/olimpex-crm-app/_next/static/chunks/2ktgbo0qzf8eu.css","style"]
+:HL["/olimpex-crm-app/_next/static/media/logo-olimpex.1_fz-dkqdjwir.png","image"]
+2:[["children",{"s":"__PAGE__","h":160}]]
+1:[["children",{"s":"login","h":96,"c":"$Q2"}]]
+0:{"b":"J_J2tK2lOm8yFsS5TjIa6","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
